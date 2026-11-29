@@ -1,90 +1,67 @@
-# Github Achievements
+**English** | [Francais](README.fr.md) | [Espanol](README.es.md) | [Chinese](README.zh-CN.md) | [Japanese](README.ja.md) | [Russian](README.ru.md)
 
-**English** | [Français](README.fr.md) | [Español](README.es.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md) | [Русский](README.ru.md)
+# GitHub Achievements
 
-Every GitHub achievement explained + a safe sandbox to earn them
+Every GitHub profile achievement: how to earn it, the observed tiers, and what is retired. GitHub does **not publish tier thresholds**, so the numbers below are community-observed from several sources that agree on the main values (verified November 2026). Treat them as close, not official.
 
-## 🏅 Every Badge, Every Tier
+## Earnable today
 
-| Badge | How to earn it | Tiers |
-|---|---|---|
-| **Quickdraw** | Close an issue within 5 minutes of opening it | — |
-| **YOLO** | Merge a PR without code review | — |
-| **Pull Shark** | Merge pull requests | 2 / 16 / 128 / **1024** |
-| **Pair Extraordinaire** | Co-authored commits on merged PRs | 1 / 10 / 24 / **48** |
-| **Galaxy Brain** | Accepted answers in Discussions | 2 / 8 / 16 / **32** |
-| **Starstruck** | Stars on your repos | 16 / 128 / **512** / 4096 |
-| **Open Sourcerer** | PRs merged on public repos *(currently closed)* | — |
-| **Heart On Your Sleeve** | Emoji reactions on your content *(currently closed)* | — |
-| **Public Sponsor** | Sponsor open-source work via GitHub Sponsors | — |
-| **Developer Program Member** | Register at github.com/developer/register | — |
-| **Mars 2020 / Arctic Code Vault** | Historical events — unobtainable | — |
+| Badge | How to earn | Tiers (observed counts) | Meaningful? |
+|-------|-------------|-------------------------|-------------|
+| **Pull Shark** | get pull requests merged (your own repositories count) | x1 at 2, then 16, 128, 1,024 merged PRs | gameable on your own repos; honest when PRs go to others |
+| **Starstruck** | own a repository that gets starred | 16, 128, 512, 4,096 stars on one repository | reflects real interest, hard to fake at scale |
+| **Pair Extraordinaire** | co-author commits (`Co-authored-by`) on merged PRs | 1, 10, 24, 48 merged PRs | shows collaboration |
+| **Galaxy Brain** | have your answers accepted in Discussions | 2, 8, 16, 32 accepted answers | shows helpfulness; needs active discussions |
+| **Quickdraw** | close an issue or PR within 5 minutes of opening | single tier | trivial, a joke badge |
+| **YOLO** | merge a PR without a review | single tier | a mild anti-pattern in team settings |
+| **Public Sponsor** | sponsor a developer or org through GitHub Sponsors | single tier | the only one that costs money and helps someone |
 
-## ⚡ The Fastest Path to Each Badge
+## Retired (cannot be earned anymore)
 
-### 🚀 Quickdraw *(2 minutes)*
-Open an issue in any of your repos → close it immediately. Badge triggers at the next scan.
+| Badge | Origin |
+|-------|--------|
+| **Arctic Code Vault Contributor** | code in the 2020 GitHub Archive Program |
+| **Mars 2020 Contributor** | contributed to code used on the Ingenuity helicopter mission |
 
-### 🎲 YOLO *(2 minutes)*
-Open a PR on your repo → merge it **without requesting review**. Done.
+If you have them they stay on your profile.
 
-### 🦈 Pull Shark *(the grind badge)*
-Every merged PR counts — including on your own repos. Script the create/merge loop and pace it under the anti-abuse limit (~10-15 merges/min sustained, or GitHub temporarily blocks content creation).
+## Tested and switched off, or staff-only
 
-### 👥 Pair Extraordinaire *(the sneaky one)*
-The `Co-authored-by:` trailer must be in **the PR's commits**, not the merge commit:
+Some badges were trialed and removed (for example Heart On Your Sleeve and Open Sourcerer) and others are for GitHub staff. They are not earnable by normal accounts.
+
+## How display works
+
+- Achievements appear in your profile sidebar. In September 2026 profiles began showing your **highest tier** for multi-level badges.
+- You can hide individual badges in profile settings; you can still see them yourself.
+- Click a badge to see the milestones and what triggered them. Counts from private repositories appear as inaccessible to others.
+
+## Honest advice: earn them by doing real things
+
+| If you want | Do this honestly |
+|-------------|------------------|
+| Pull Shark | contribute fixes to projects you use; each merged PR counts |
+| Starstruck | build one repository that solves a problem and explain it well |
+| Pair Extraordinaire | pair on real work and add `Co-authored-by` trailers |
+| Galaxy Brain | answer questions in the Discussions of projects you know |
+| Public Sponsor | sponsor a maintainer whose work you depend on |
+
+**What not to do:** mass-opening trivial PRs on strangers' repositories, trading stars in star-for-star schemes, or farming badges with empty PRs on your own repos. Maintainers notice, and a profile of hollow badges reads worse than a profile with none. GitHub's community guidelines also discourage inauthentic activity.
+
+## Tier planning
+
+```text
+Pull Shark:  2 -> 16 -> 128 -> 1024
+Starstruck:  16 -> 128 -> 512 -> 4096
+Pair Extra:  1 -> 10 -> 24 -> 48
+Galaxy Brain: 2 -> 8 -> 16 -> 32
 ```
-Co-authored-by: friend <12345+theiruser@users.noreply.github.com>
-```
-Each merged PR with a co-authored commit counts once toward the 48.
 
-### 🧠 Galaxy Brain *(the one that bites back)*
-Discussions must have a **Q&A category** and someone must *accept* your answer. Marking your own answer on your own discussion **does not count** — the accept must come from the discussion author or another maintainer. Two-account or community approaches work.
+A realistic path to Pull Shark x2 is simply a few months of genuine open-source contribution. See [open-source-guide](https://github.com/aixisstudio/open-source-guide) and [first-pull-request](https://github.com/aixisstudio/first-pull-request).
 
-### ⭐ Starstruck *(can't be faked)*
-Stars come from real users — ship something people want, promote it in the right places. This repo's sibling project [Wiretap](https://github.com/aixisstudio/Wiretap) is a living example.
+## Check your progress
 
-## 🧪 The Sandbox
+Community tools (a `gh` CLI extension and web checkers) can show your counts versus the next tier. They call GitHub with your own authentication - review what a tool asks for before you sign in.
 
-This repo has an **auto-merge bot** (`pull_request_target` workflow). To safely earn YOLO/Pull Shark activity *here*:
+## Related from aiXis Studio
 
-1. Fork this repo
-2. Edit `sandbox.md` in your fork (add a line — anything)
-3. Open a PR **that only touches `sandbox.md`**
-4. The bot merges it automatically — check your merged-PR count
-
-> Only `sandbox.md` changes are auto-merged, for obvious security reasons.
-
-## ❓ FAQ
-
-- **When do badges appear?** GitHub recalculates achievements in batches — anywhere from a few hours to ~3 days after the triggering activity.
-- **Do tiers upgrade?** Yes — the badge levels up automatically as you cross thresholds.
-- **Can I lose a badge?** Tier-based badges (Starstruck, Pull Shark, Pair Extraordinaire, Galaxy Brain) recalculate — dropping below a threshold demotes you. Deleted repos stop counting.
-- **Is this against the rules?** GitHub's ToS prohibits spam and abuse. The badges are cosmetic; the community norms are what they are. Practice responsibly — a profile with diamond Pull Shark and 3 followers raises eyebrows, not admiration.
-
-## 🔬 Verified mechanics (community-tested)
-
-| Badge | What counts | What doesn't |
-|---|---|---|
-| Pull Shark | PR merged on any repo you don't own... or do own | reverts, drafts |
-| Pair Extraordinaire | `Co-authored-by:` in merge commit | regular commits |
-| Galaxy Brain | Accepted answer in Q&A discussion | upvotes alone |
-| Heart On Your Sleeve | Any ❤️ reaction on your content | reactions on others' |
-| YOLO | Merge with zero reviews requested | "review skipped" still counts as review |
-
-## ⚠️ Rate-limit reality
-
-GitHub recalculates achievements on a delayed cron — merges to badge can take 24-48h. The `/settings/appearance` showcase may lag a week. Don't panic if a completed action doesn't show instantly.
-
-## 🧪 Ethical farming
-
-- A private sandbox repo gets you Pull Shark/YOLO/Pair legitimately — it's your own repo, your own PRs.
-- Galaxy Brain genuinely requires another human's question OR a second account asking you.
-- Heart On Your Sleeve needs real people reacting — hence this repo's sandbox issue.
-
----
-Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Wiretap](https://github.com/aixisstudio/Wiretap), the open-source application firewall.
-
-## License
-
-MIT
+[readme-badges](https://github.com/aixisstudio/readme-badges) | [skill-badges](https://github.com/aixisstudio/skill-badges) | [animated-readme](https://github.com/aixisstudio/animated-readme) | [github-profile-templates](https://github.com/aixisstudio/github-profile-templates) | [github-achievements](https://github.com/aixisstudio/github-achievements) | **[Wiretap](https://github.com/aixisstudio/Wiretap)**
